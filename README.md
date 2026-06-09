@@ -96,7 +96,7 @@ global-happiness-decoder/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/global-happiness-decoder.git
+git clone https://github.com/Sinali21/Global-Happiness-Decoder.git
 cd global-happiness-decoder
 ```
 
@@ -150,7 +150,7 @@ http://127.0.0.1:8050
 
 **Sinali**
 Data Science Student — SLIIT
-[LinkedIn](https://www.linkedin.com/in/your-profile) · [GitHub](https://github.com/Sinali21)
+[GitHub](https://github.com/Sinali21)
 
 ---
 
