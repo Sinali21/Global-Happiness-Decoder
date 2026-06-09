@@ -149,7 +149,7 @@ http://127.0.0.1:8050
 ## 👩‍💻 Author
 
 **Sinali**
-Data Science Student — SLIIT
+(Data Science Student — SLIIT)
 [GitHub](https://github.com/Sinali21)
 
 ---
