@@ -1,0 +1,28 @@
+,importance
+global_happiness_gap,0.996462
+year_normalized,0.002615
+regional_rank,0.000302
+wellbeing_index,8.3e-05
+regional_happiness_gap,8e-05
+gdp_social_ratio,6.1e-05
+Freedom to make life choices,4.3e-05
+Generosity,3.9e-05
+is_top_quartile,3e-05
+social_freedom_index,2.9e-05
+Social support,2.4e-05
+happiness_momentum,2.4e-05
+regional_gdp_gap,2.2e-05
+gdp_growth_yoy,2.2e-05
+Healthy life expectancy,2e-05
+corruption_inv,1.9e-05
+freedom_corruption_gap,1.8e-05
+rank_trend_3yr,1.8e-05
+log_gdp,1.8e-05
+Perceptions of corruption,1.6e-05
+region_encoded,1.6e-05
+wealth_health_index,1.5e-05
+GDP per capita,1.1e-05
+is_covid_year,9e-06
+is_improving,3e-06
+is_western,0.0
+is_high_gdp,0.0

@@ -1,0 +1,6 @@
+finding_id,title,summary,top_predictor,r_squared,p_value,significant,global_change,correlation
+1,GDP is NOT the #1 happiness predictor,Social support (r=0.7441) rivals GDP (r=0.6314). GDP ranks #3 among core predictors.,Social support,,,,,
+2,Hidden happiness anomalies (2024),GDP explains only 59.1% of happiness variance. 8 countries are far happier than their GDP predicts.,,0.5906,,,,
+3,COVID-19 statistically changed global happiness,"Paired t-test: t=-3.721, p=0.0003. Mean happiness increased by 0.0563 points from 2019→2020.",,,0.00028149466218438764,True,,
+4,A decade of happiness shifts (2015–2024),Global average rose by 0.121 points. Ivory Coast improved most (+1.425). Lebanon declined most (-2.133).,,,,,0.121,
+5,The Generosity Paradox,"Generosity has the weakest linear correlation (r=0.1056, p=0.0000) yet its relationship with happiness is complex and non-linear.",,,,,,0.1056

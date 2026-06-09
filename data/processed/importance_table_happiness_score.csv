@@ -1,0 +1,28 @@
+feature,builtin_importance,permutation_mean,permutation_std
+global_happiness_gap,0.9954,1.95803,0.116282
+year_normalized,0.003686,0.007199,0.0003
+gdp_growth_yoy,4.9e-05,6.3e-05,8e-06
+regional_gdp_gap,5.1e-05,3.8e-05,6e-06
+happiness_momentum,2.5e-05,3.1e-05,6e-06
+regional_happiness_gap,0.00011,2.3e-05,2e-06
+Healthy life expectancy,1.1e-05,1.6e-05,4e-06
+gdp_social_ratio,0.000212,1.5e-05,1e-05
+social_freedom_index,1.7e-05,1.3e-05,4e-06
+wealth_health_index,1.3e-05,1.1e-05,3e-06
+Social support,7.4e-05,1e-05,3e-06
+region_encoded,1.6e-05,7e-06,5e-06
+log_gdp,9e-06,7e-06,3e-06
+Generosity,1.6e-05,6e-06,9e-06
+regional_rank,6.7e-05,5e-06,1e-05
+rank_trend_3yr,1.5e-05,3e-06,4e-06
+GDP per capita,2e-06,2e-06,1e-06
+Freedom to make life choices,4.4e-05,1e-06,2e-06
+Perceptions of corruption,3.9e-05,1e-06,8e-06
+is_top_quartile,0.0,0.0,0.0
+is_high_gdp,0.0,0.0,0.0
+freedom_corruption_gap,6e-06,-0.0,2e-06
+is_improving,0.0,0.0,0.0
+is_western,0.0,0.0,0.0
+is_covid_year,5e-06,-3e-06,2e-06
+corruption_inv,3e-06,-6e-06,2e-06
+wellbeing_index,0.000129,-1.9e-05,1.2e-05
